@@ -1,7 +1,7 @@
-TOC in the sidebar
-- first 
-- second
-  - white
-  - blue
-  - green
--third
+# [TOC in the sidebar](https://github.com/whlms/whlms.github.io/wiki)
+## first 
+## [second](https://github.com/whlms/whlms.github.io/wiki/second-page)
+- [white](https://github.com/whlms/whlms.github.io/wiki/second-page)
+- [blue](https://github.com/whlms/whlms.github.io/wiki/second-page)
+- [green](https://github.com/whlms/whlms.github.io/wiki/second-page)
+- [third](https://github.com/whlms/whlms.github.io/wiki/second-page)
